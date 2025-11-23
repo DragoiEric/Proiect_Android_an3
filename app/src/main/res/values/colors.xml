@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="navy_bg">#143654</color>
+    <color name="content_bg">#F6F7FB</color>
+    <color name="balance_grad_start">#3B77C4</color>
+    <color name="balance_grad_end">#285A93</color>
+    <color name="expense_red">#E53935</color>
+    <color name="income_green">#2E7D32</color>
+    <color name="fab_blue">#2F80FF</color>
+
+</resources>
